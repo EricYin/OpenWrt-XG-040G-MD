@@ -1,3 +1,6 @@
+git clone https://github.com/your-name/repo-a.git
+cd repo-a
+
 git remote add source https://github.com/OWNER/SOURCE-REPO.git
 
 # 获取来源仓库的分支
